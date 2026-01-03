@@ -1,0 +1,20 @@
+[
+  {
+    "url": "www.gmail.com",
+    "title": "gmail",
+    "tags": [
+      "mail"
+    ],
+    "note": "test",
+    "added_at": "2026-01-03T10:56:25"
+  },
+  {
+    "url": "hotmail.com",
+    "title": "old",
+    "tags": [
+      "older"
+    ],
+    "note": "mail",
+    "added_at": "2026-01-03T11:00:52"
+  }
+]
